@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>COUNTDOWN TIMER</title>
+    <style>
+        body {
+
+            text-align: center;
+            background-color: hsl(90, 50%, 98%);
+        }
+
+        input {
+            padding: 8px;
+            margin: 10px;
+        }
+
+        button {
+            padding: 8px 15px;
+            background-color: blue;
+            color: white;
+        }
+</style>
+</head>
+<body>
+    <h1>COUNTDOWN TIMER</h1>
+
+    ENTER THE NUMBER :<br>
+    <input type="number" id="num"><br>
+    <button onclick="startCountdown()"> Start</button>
+
+
+    <p id="result"></p>
+
+<script>
+        function startCountdown() {
+            let n = document.getElementById("num").value;
+            let output = "";
+            
+            for (let i = n; i >= 0; i--) {
+                output += i + " ";
+            }
+
+            document.getElementById("result").innerHTML = output;
+        }
+    </script>
+    
+</body>
+</html>
